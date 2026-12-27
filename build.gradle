@@ -15,7 +15,7 @@ buildscript {
 
 plugins {
     //git commit plugin to be able to create git.properties file and info for Spring boot actuator endpoint
-    id "com.gorylenko.gradle-git-properties" version "1.4.17"
+    id "com.gorylenko.gradle-git-properties" version "1.5.2"
 }
 
 allprojects {
